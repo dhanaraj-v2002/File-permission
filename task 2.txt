@@ -1,0 +1,9 @@
+dhanu@DESKTOP-3UF45SP:~$ pwd
+/home/dhanu
+dhanu@DESKTOP-3UF45SP:~$ touch demo.txt
+dhanu@DESKTOP-3UF45SP:~$ ls -l /home/dhanu/demo.txt
+-rw-r--r-- 1 dhanu dhanu 0 Jan 28 06:33 /home/dhanu/demo.txt
+dhanu@DESKTOP-3UF45SP:~$ chmod 764 /home/dhanu/demo.txt
+dhanu@DESKTOP-3UF45SP:~$ ls -l /home/dhanu/demo.txt
+-rwxrw-r-- 1 dhanu dhanu 0 Jan 28 06:33 /home/dhanu/demo.txt
+dhanu@DESKTOP-3UF45SP:~$
